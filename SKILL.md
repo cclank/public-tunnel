@@ -1,7 +1,7 @@
 ---
 name: public-tunnel
 description: 基于 SSH + Serveo 的简易公网暴露脚本，适合把本地 HTTP 服务临时分享给外部访问。
-触发场景：需要快速暴露本地开发服务、临时给他人查看页面或接口时使用。
+trigger: 需要快速暴露本地开发服务、临时给他人查看页面或接口时使用。
 ---
 
 # public-tunnel
